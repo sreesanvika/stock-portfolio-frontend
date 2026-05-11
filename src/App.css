@@ -1,0 +1,76 @@
+/* MAIN LAYOUT */
+
+.app-container {
+  display: flex;
+  min-height: 100vh;
+  background: linear-gradient(
+    135deg,
+    #020617,
+    #0f172a,
+    #111827,
+    #1e293b
+  );
+  overflow: hidden;
+}
+
+/* SIDEBAR */
+
+.sidebar {
+  width: 240px;
+  min-width: 240px;
+  height: 100vh;
+  background: linear-gradient(
+    180deg,
+    #00172d,
+    #002b5c,
+    #003b7a
+  );
+  color: white;
+  box-shadow: 4px 0 20px rgba(0,0,0,0.25);
+  position: sticky;
+  top: 0;
+}
+
+/* CONTENT AREA */
+
+.content {
+  flex: 1;
+  padding: 30px;
+  overflow-y: auto;
+  color: white;
+}
+
+/* SCROLLBAR */
+
+.content::-webkit-scrollbar {
+  width: 8px;
+}
+
+.content::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 10px;
+}
+
+.content::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media screen and (max-width: 768px) {
+
+  .app-container {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    min-width: 100%;
+    height: auto;
+    position: relative;
+  }
+
+  .content {
+    padding: 20px;
+  }
+}

@@ -1,0 +1,59 @@
+.dashboard {
+  padding: 20px;
+  color: white;
+}
+
+.cards {
+  display: flex;
+  gap: 20px;
+}
+
+.card {
+  flex: 1;
+  background: #111c2e;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.card p {
+  color: #aaa;
+}
+
+.card h2 {
+  margin-top: 10px;
+}
+
+.profit h2 {
+  color: #22c55e;
+}
+
+/* ADD BOX */
+.add-box {
+  margin: 20px 0;
+  padding: 15px;
+  text-align: center;
+  border: 2px dashed #22c55e;
+  border-radius: 10px;
+  color: #22c55e;
+  cursor: pointer;
+}
+
+/* CHART SECTION */
+.charts {
+  display: flex;
+  gap: 20px;
+}
+
+.chart-card {
+  flex: 2;
+  background: #111c2e;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.chart-card.small {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

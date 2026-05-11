@@ -1,0 +1,77 @@
+/* Page */
+.transactions-page {
+  background: #0f172a;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* Title */
+.transactions-title {
+  color: white;
+  margin-bottom: 20px;
+}
+
+/* Table container */
+.transactions-table {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+/* Info text */
+.info-text {
+  color: #ccc;
+  text-align: center;
+}
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+/* Header */
+thead {
+  background: #2f3640;
+}
+
+thead th {
+  color: white;
+  padding: 12px;
+}
+
+/* Rows */
+tbody tr {
+  background: #0f172a;
+  border-bottom: 1px solid #2d3748;
+}
+
+tbody tr:hover {
+  background: #2d3748;
+}
+
+tbody td {
+  padding: 12px;
+  text-align: center;
+  color: white;
+}
+
+/* BUY / SELL */
+.buy {
+  color: #00ff99;
+  font-weight: bold;
+}
+
+.sell {
+  color: #ff4d4d;
+  font-weight: bold;
+}
+
+/* Status badge */
+.status-badge {
+  background: rgba(0, 255, 153, 0.15);
+  color: #00ff99;
+  padding: 5px 10px;
+  border-radius: 6px;
+  font-size: 14px;
+}

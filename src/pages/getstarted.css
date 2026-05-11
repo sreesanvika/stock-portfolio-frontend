@@ -1,0 +1,87 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Container */
+.get-container {
+  height: 100vh;
+  background: linear-gradient(to right, #020617, #1d4ed8);
+  color: white;
+}
+
+/* 🔝 Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 50px;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.nav-links span {
+  margin-left: 20px;
+  cursor: pointer;
+  color: #cbd5f5;
+}
+
+/* 🎯 Hero */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  height: 85%;
+  padding: 0 50px;
+}
+
+/* LEFT */
+.left {
+  max-width: 500px;
+}
+
+.left h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.left p {
+  color: #cbd5f5;
+  margin-bottom: 30px;
+}
+
+/* Buttons */
+.buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.primary-btn {
+  padding: 12px 24px;
+  background: linear-gradient(90deg, #2563eb, #1d4ed8);
+  border: none;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.primary-btn:hover {
+  transform: translateY(-2px);
+}
+
+.secondary-btn {
+  padding: 12px 24px;
+  background: transparent;
+  border: 1px solid #2563eb;
+  color: #2563eb;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* RIGHT IMAGE */
+.right img {
+  width: 500px;
+  border-radius: 12px;
+}

@@ -1,0 +1,109 @@
+/* ROOT */
+.settings-page {
+  padding: 30px;
+  color: #e6edf3;
+}
+
+/* Title */
+.settings-page h1 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+/* Tabs */
+.settings-page .settings-tabs {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.settings-page .settings-tabs span {
+  padding: 8px 16px;
+  border-radius: 20px;
+  background: #020617;
+  border: 1px solid #1f2937;
+  cursor: pointer;
+  color: #9ca3af;
+  transition: all 0.3s ease;
+}
+
+.settings-page .settings-tabs span:hover {
+  background: #1e293b;
+  color: white;
+}
+
+.settings-page .settings-tabs span.active {
+  background: #2563eb;
+  color: white;
+  border: none;
+}
+
+/* Card */
+.settings-page .settings-card {
+  background: #0f172a;
+  padding: 30px;
+  border-radius: 12px;
+  max-width: 800px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+/* Form Layout */
+.settings-page .form-row {
+  display: flex;
+  gap: 20px;
+}
+
+.settings-page .form-group {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  margin-top: 15px;
+}
+
+.settings-page label {
+  margin-bottom: 6px;
+  font-size: 14px;
+  color: #9ca3af;
+}
+
+/* Inputs */
+.settings-page input {
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #1f2937;
+  background: #020617;
+  color: white;
+  outline: none;
+  transition: 0.3s;
+}
+
+.settings-page input:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2);
+}
+
+/* Toggle */
+.settings-page .toggle {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+}
+
+/* Button */
+.settings-page .save-btn {
+  margin-top: 25px;
+  padding: 12px 25px;
+  width: 180px;
+  background: #22c55e;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.settings-page .save-btn:hover {
+  background: #16a34a;
+  transform: translateY(-1px);
+}
